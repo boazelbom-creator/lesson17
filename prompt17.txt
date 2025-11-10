@@ -1,0 +1,19 @@
+
+a. take the 120 sentences you created before describing human, cat, dog, fish behavior (they are stored in the output directory)
+b. for the following instructions, use only numpy
+c. transfer the sentences to tokens and then to vectors using word2vec and standardize each feature to have mean = 0 and standard deviation = 1
+d. subtract the mean of each feature from the corresponding feature values in all vectors
+e. construct a covariance matrix that captures how each pair of features varies together
+f. solve the covariance matrix to find its eigenvalues and eigenvectors
+g. rank the eigenvectors in descending order of their eigenvalues
+h. choose the top 3 eigenvectors (principal components) to reduce the data to 3 dimensions
+i. multiply the centered data by the selected eigenvectors
+j. plot the 3D coordinate, use 4 colored small balls to symbolize the 120 vectors
+k. print the 4 first letters of each sentence near it's ball, use small font since there are a lot of data
+l. print the percent how much of the original variance is captured by the 3 components, name it the explained variance ratio
+m. do a second similar process like you did with PCA, but now use t-SNE, you are not limited to use numpy
+n. create documents: readme, claude, planning, tasks, and write them to lesson17 directory
+o. write the code in python
+p. use virtual environment for dependencies
+
+ 
